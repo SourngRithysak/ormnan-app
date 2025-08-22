@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1066797366093",
+    "project_id": "ormnan-app",
+    "storage_bucket": "ormnan-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066797366093:android:4b13aff48436fd855a1504",
+        "android_client_info": {
+          "package_name": "com.example.ormnan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1066797366093-4g0b6mtonosv15rsa9u1khqbc9pev1e5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ormnan",
+            "certificate_hash": "d09dbd0b3a888df9fdc64673049e9d36620229f4"
+          }
+        },
+        {
+          "client_id": "1066797366093-bi81lhm2j85kdea7b6psigaph6u419ff.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS7fZQ3FfXrztUegNeuMNtYbJM_71x5xA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1066797366093-bi81lhm2j85kdea7b6psigaph6u419ff.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1066797366093-i5gcuobcm5rf1sm9b5aa73rq72km2q8g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.ormnan"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
